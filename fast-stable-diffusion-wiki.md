@@ -81,6 +81,13 @@ This is an out of memory error if you're uploading a big model (7gb or more) jus
 
 Seems to be a bit of a fight between whatever server is working best at the time, if gradio server isn't working as desired untick the box and run through the tunnel server link and vice versa 
 
+**Extension errors:**
+
+If you're installing and running extensions through Automatic1111 when you run into an error with those extension first try searching through the Automatic1111 github issues for similar errors.
+
+### ADDITIONAL INFO
+
+Weights and biases paper on training SD with dreambooth here https://wandb.ai/psuraj/dreambooth/reports/Training-Stable-Diffusion-with-Dreambooth--VmlldzoyNzk0NDc3#the-experiment-settings might give you a better understanding of text encoders influence on your training.
 
 
 
