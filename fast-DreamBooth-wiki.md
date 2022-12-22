@@ -5,22 +5,27 @@ Make sure you're using the latest notebook! https://colab.research.google.com/gi
 # Getting started
 
 First things first, use the latest notebook from the link above :)
-Once you have loaded up the notebook you will be greeted with this colab screen 
-![Screenshot_20221220_142931_Chrome](https://user-images.githubusercontent.com/98224593/208584772-50404393-4fdd-4ff6-ab44-e9b2283d5453.jpg)
+Once you have loaded up the notebook you will be greeted with this colab screen.
+
+![209070734-0ac99b8c-ccb9-4085-82f1-7f038398aa3a](https://user-images.githubusercontent.com/98224593/209071552-27c0361a-546c-4745-a978-35c90ca872bc.png)
+
 
 At this point you can either stay on this always updated colab page or make a copy to your gdrive by going to "_file_" then "_save a copy in drive_" like so. 
-![Screenshot_20221220_143828_Chrome](https://user-images.githubusercontent.com/98224593/208585074-e64a593c-16a1-4195-be72-ed9ecd53b54e.jpg)
+![ben1](https://user-images.githubusercontent.com/98224593/209071114-04b6612e-a1dd-414e-9cb9-6fdff6b5a446.png)
 
 ## Setting up for training
 Now we have the notebook ready for use, to start we have to mount to gdrive, to do so click the play button on the first cell. 
 ![Screenshot_20221220_150426_Chrome](https://user-images.githubusercontent.com/98224593/208588423-5b0957c7-bbb6-4e9d-9148-0ee75ecc2225.jpg)
 
 Once it connects to the runtime you will be asked to sign in with your Google account, after signing in you will be returned to the notebook where we can start running our next cells.
+
 ![Screenshot_20221220_150440_Chrome](https://user-images.githubusercontent.com/98224593/208588687-01773814-9ac5-4371-93e8-509f38f975be.jpg)
+
 After gdrive mounting you will run the Dependencies cell, next will be the model download make sure you select the model you want to train with! There are many options to play with here as you can load your own models from gdrive/huggingface. Also if you're loading the 1.5 model for the first time you will have to accept the terms and conditions from here: "https://huggingface.co/runwayml/stable-diffusion-v1-5"
 You will also need a huggingface token to get this log in to huggingface and go to Setting/Access tokens and create a new read token.
 
 Time to create a session, the session name can be anything you want as you only use it to load previously trained models to retrain/use I usually just name it the same as my instance token.
+
 ![Screenshot_20221220_155007_Chrome](https://user-images.githubusercontent.com/98224593/208593518-538167d1-6072-4acd-9b98-cc697a83d59a.jpg)
 
 Now this part is very important for training we need `instance_images` these are the images of the subject/style you wish to train, as sd 1.5 is trained at 512x512 highly recommended cropping your images down to this size for training to avoid any unexpected results, an easy method of doing this is using a website like 
@@ -71,7 +76,7 @@ All of this isn't set in stone this tech is quite new and everyone is trying to 
 
 **Moduel errors:** 
 
-From what I've seen most of the time this is an issue if you have an old sd folder by running an older colab best way to fix this is deleting the sd folder in colab and rerunning auto1111
+From what I've seen most of the time this is an issue if you have an old sd folder by running an older colab best way to fix this is deleting the sd folder in gdrive and rerunning auto1111
 
 **^C errors:** 
 
