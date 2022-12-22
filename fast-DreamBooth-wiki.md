@@ -11,10 +11,12 @@ Once you have loaded up the notebook you will be greeted with this colab screen.
 
 
 At this point you can either stay on this always updated colab page or make a copy to your gdrive by going to "_file_" then "_save a copy in drive_" like so. 
+
 ![ben1](https://user-images.githubusercontent.com/98224593/209071114-04b6612e-a1dd-414e-9cb9-6fdff6b5a446.png)
 
 ## Setting up for training
-Now we have the notebook ready for use, to start we have to mount to gdrive, to do so click the play button on the first cell. 
+Now we have the notebook ready for use, to start we have to mount to gdrive, to do so click the play button on the first cell.
+ 
 ![Screenshot_20221220_150426_Chrome](https://user-images.githubusercontent.com/98224593/208588423-5b0957c7-bbb6-4e9d-9148-0ee75ecc2225.jpg)
 
 Once it connects to the runtime you will be asked to sign in with your Google account, after signing in you will be returned to the notebook where we can start running our next cells.
