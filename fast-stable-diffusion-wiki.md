@@ -23,8 +23,8 @@ Once it connects to the runtime you will be asked to sign in with your Google ac
 
 ![Screenshot_20221220_150440_Chrome](https://user-images.githubusercontent.com/98224593/208588687-01773814-9ac5-4371-93e8-509f38f975be.jpg)
 
-After gdrive mounting you will run the Dependencies cell, next will be the model download make sure you select the model you want to train with! There are many options to play with here as you can load your own models from gdrive/huggingface. Also if you're loading the 1.5 model for the first time you will have to accept the terms and conditions from here: "https://huggingface.co/runwayml/stable-diffusion-v1-5"
-You will also need a huggingface token to get this log in to huggingface and go to Setting/Access tokens and create a new read token.
+After gdrive mounting you will run the Dependencies cell, next will be the model download make sure you select the model you want to train with! There are many options to play with here as you can load your own models from gdrive/huggingface. ~~Also if you're loading the 1.5 model for the first time you will have to accept the terms and conditions from here: "https://huggingface.co/runwayml/stable-diffusion-v1-5"
+You will also need a huggingface token to get this log in to huggingface and go to Setting/Access tokens and create a new read token.~~
 
 Time to create a session, the session name can be anything you want as you only use it to load previously trained models to retrain/use I usually just name it the same as my instance token.
 
